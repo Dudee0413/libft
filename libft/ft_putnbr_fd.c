@@ -6,7 +6,7 @@
 /*   By: zdudas <zdudas@student.42vienna.com>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/02 20:43:18 by zdudas            #+#    #+#             */
-/*   Updated: 2025/11/03 00:55:47 by zdudas           ###   ########.fr       */
+/*   Updated: 2025/11/03 01:06:26 by zdudas           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -40,14 +40,4 @@ void	ft_putnbr_fd(int n, int fd)
 		c = '0' + (nl % 10);
 		write(fd, &c, 1);
 	}
-}
-
-int main(void)
-{
-    ft_putnbr_fd(42, 1);
-    ft_putchar_fd('\n', 1);
-    ft_putnbr_fd(-12345, 1);
-    ft_putchar_fd('\n', 1);
-    ft_putnbr_fd(0, 1);
-    ft_putchar_fd('\n', 1);
 }
