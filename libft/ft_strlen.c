@@ -6,7 +6,7 @@
 /*   By: zdudas <zdudas@student.42vienna.com>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/02 17:29:27 by zdudas            #+#    #+#             */
-/*   Updated: 2025/10/19 23:24:37 by zdudas           ###   ########.fr       */
+/*   Updated: 2025/11/02 14:58:00 by zdudas           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,3 +21,12 @@ size_t	ft_strlen(const char *c)
 		len++;
 	return (len);
 }
+/*
+#include <stdio.h>
+
+int main(void)
+{
+	printf("ft_strlen: %zu\n", ft_strlen("Hello"));
+	printf("ft_strlen: %zu\n", ft_strlen("Vienna"));
+}
+*/

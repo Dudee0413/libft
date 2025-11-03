@@ -6,7 +6,7 @@
 /*   By: zdudas <zdudas@student.42vienna.com>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/02 17:48:00 by zdudas            #+#    #+#             */
-/*   Updated: 2025/10/29 20:25:55 by zdudas           ###   ########.fr       */
+/*   Updated: 2025/11/02 15:26:13 by zdudas           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,3 +26,13 @@ void	*ft_memset(void *s, int c, size_t n)
 	}
 	return (s);
 }
+/*
+#include <stdio.h>
+
+int main(void)
+{
+    char str[10] = "abcdef";
+    ft_memset(str + 2, 'X', 3);
+    printf("ft_memset: %s\n", str);
+}
+*/

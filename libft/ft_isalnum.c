@@ -6,7 +6,7 @@
 /*   By: zdudas <zdudas@student.42vienna.com>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/02 16:43:39 by zdudas            #+#    #+#             */
-/*   Updated: 2025/10/29 15:47:11 by zdudas           ###   ########.fr       */
+/*   Updated: 2025/11/02 14:46:38 by zdudas           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,3 +19,13 @@ int	ft_isalnum(int c)
 		return (1);
 	return (0);
 }
+/*
+#include <stdio.h>
+
+int main(void)
+{
+	printf("ft_isalnum: %d\n", ft_isalnum('A'));
+	printf("ft_isalnum: %d\n", ft_isalnum('5'));
+	printf("ft_isalnum: %d\n", ft_isalnum(' '));
+}
+*/

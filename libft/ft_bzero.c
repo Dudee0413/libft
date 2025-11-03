@@ -6,7 +6,7 @@
 /*   By: zdudas <zdudas@student.42vienna.com>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/02 18:13:02 by zdudas            #+#    #+#             */
-/*   Updated: 2025/10/29 15:46:32 by zdudas           ###   ########.fr       */
+/*   Updated: 2025/11/02 15:35:36 by zdudas           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,3 +23,13 @@ void	ft_bzero(void *s, size_t n)
 		i++;
 	}
 }
+/*
+#include <stdio.h>
+
+int	main(void)
+{
+	char str[10] = "abcdef";
+	ft_bzero(str + 3, 2);
+	printf("ft_bzero: %s\n", str);
+}
+*/
