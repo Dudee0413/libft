@@ -103,7 +103,3 @@ Include the header in your source files:
 - [man7.org — Linux man pages](https://man7.org/linux/man-pages/)
 - [42 Norm](https://github.com/42School/norminette)
 - [norminette tool](https://github.com/42School/norminette)
-
-### AI usage
-
-Claude Code (claude.ai/code) was used to generate the `README.md` file based on the subject requirements and the existing source files. All library code was written independently.
